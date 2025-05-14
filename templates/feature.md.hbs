@@ -1,0 +1,37 @@
+# {{name}}
+{{#if description}}
+## Descrição
+{{description}}
+{{/if}}
+
+{{#if components}}
+## Componentes Afetados
+{{#each components}}
+- {{this}}
+{{/each}}
+{{/if}}
+
+{{#if dependencies}}
+## Dependências
+{{#each dependencies}}
+- {{this}}
+{{/each}}
+{{/if}}
+
+## Critérios de Aceitação
+{{#each acceptance_criteria}}
+{{@index}}. {{this}}
+{{/each}}
+
+{{#if notes}}
+## Notas Adicionais
+{{notes}}
+{{/if}}
+
+<!-- AI-METADATA
+{
+  "type": "feature",
+  "created_at": "{{timestamp}}",
+  "owner": "{{owner}}"
+}
+-->
