@@ -292,6 +292,7 @@ Retorna JSON com:
 
 ## **10. Considerações Finais**
 - Este documento é um ponto de partida e deve ser atualizado conforme o projeto evolui.
-- Utilize sempre a IA para validar e sugerir melhorias, mas mantenha o controle humano sobre decisões críticas.1
+- Utilize sempre a IA para validar e sugerir melhorias, mas mantenha o controle humano sobre decisões críticas.
+- A colaboração entre desenvolvedores e IA é essencial para o sucesso do projeto.
 
 
