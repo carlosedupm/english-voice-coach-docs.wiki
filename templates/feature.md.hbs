@@ -1,37 +1,32 @@
-# {{name}}
-{{#if description}}
-## Descrição
-{{description}}
-{{/if}}
+---
+title: "{{featureName}}"
+description: "{{featureDescription}}"
+date: "{{date}}"
+author: "{{author}}"
+status: "draft"
+---
 
-{{#if components}}
-## Componentes Afetados
-{{#each components}}
-- {{this}}
-{{/each}}
-{{/if}}
+## Objetivo
+Descreva o propósito desta feature
 
-{{#if dependencies}}
-## Dependências
-{{#each dependencies}}
-- {{this}}
-{{/each}}
-{{/if}}
+## Requisitos
+- RF{{requirementId}}: Descrição do requisito
 
-## Critérios de Aceitação
-{{#each acceptance_criteria}}
-{{@index}}. {{this}}
-{{/each}}
+## Fluxo Principal
+```mermaid
+graph TD
+    A[Passo 1] --> B[Passo 2]
+    B --> C[Passo 3]
+```
 
-{{#if notes}}
-## Notas Adicionais
-{{notes}}
-{{/if}}
+## Configuração
+```yaml
+# Exemplo de configuração
+{{featureName}}:
+  enabled: true
+  timeout: 30s
+```
 
-<!-- AI-METADATA
-{
-  "type": "feature",
-  "created_at": "{{timestamp}}",
-  "owner": "{{owner}}"
-}
--->
+## Referências
+- [Documentação Relacionada](#)
+- [Issue #{{issueNumber}}]({{issueLink}})

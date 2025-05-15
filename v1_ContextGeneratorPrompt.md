@@ -196,25 +196,12 @@ stateDiagram-v2
 
 ## 9. Implementações Recentes
 
-### Configuração do Redis no DevContainer
-```yaml
-redis:
-  image: redis:7-alpine
-  restart: unless-stopped
-  volumes:
-    - redis_data:/data
-  ports:
-    - "6379:6379"
-  command: redis-server --save 60 1 --loglevel warning
-  healthcheck:
-    test: ["CMD", "redis-cli", "ping"]
-    interval: 5s
-    timeout: 3s
-    retries: 3
-```
-- Persistência de dados via volume redis_data
-- Configuração automática de healthcheck
-- Porta 6379 exposta para desenvolvimento
+### Configuração do Redis
+Consulte `configuration-guide.md` para detalhes completos da configuração do Redis, incluindo:
+- Imagem Docker recomendada
+- Configuração de portas
+- Health checks automáticos
+- Persistência de dados
 
 ### Sistema de Cache Avançado
 - Métricas detalhadas por tipo de operação:
@@ -294,5 +281,3 @@ Retorna JSON com:
 - Este documento é um ponto de partida e deve ser atualizado conforme o projeto evolui.
 - Utilize sempre a IA para validar e sugerir melhorias, mas mantenha o controle humano sobre decisões críticas.
 - A colaboração entre desenvolvedores e IA é essencial para o sucesso do projeto.
-
-

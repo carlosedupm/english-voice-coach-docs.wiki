@@ -1,14 +1,25 @@
 # Guia de Configuração de Secrets
 
-## Variáveis Necessárias
+## Configuração do Redis
 
-| Variável | Descrição | Obrigatória | Exemplo |
-|----------|-----------|-------------|---------|
-| `OPENAI_API_KEY` | Chave para API do OpenAI Whisper | Sim | sk-... |
-| `MONGODB_URI` | URL de conexão com MongoDB Atlas | Sim | mongodb+srv://... |
-| `REDIS_URL` | URL para conexão Redis | Não | redis://... |
-| `NEXTAUTH_SECRET` | Segredo para criptografia JWT | Sim | 32 caracteres aleatórios |
-| `NEXTAUTH_URL` | URL base da aplicação | Sim | http://localhost:3000 |
+```yaml
+redis:
+  image: redis:7-alpine
+  ports: ["6379:6379"]
+  healthcheck:
+    test: ["CMD", "redis-cli", "ping"]
+    interval: 5s
+    timeout: 3s
+    retries: 3
+```
+
+## Variáveis de Ambiente
+
+Consulte o arquivo `.env.example` para a lista completa de variáveis necessárias, incluindo:
+
+- Configurações de banco de dados (MongoDB, Redis)
+- Chaves de autenticação (NextAuth)
+- Integrações com serviços externos (OpenAI)
 
 ## Como Configurar
 

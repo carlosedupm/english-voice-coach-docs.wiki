@@ -1,0 +1,35 @@
+---
+title: {{name}}
+description: {{description}}
+category: components
+---
+
+# {{name}}
+
+```tsx
+{{> example}}
+```
+
+## Features
+
+- **Type**: {{type}}
+- **Variants**: {{variants}}
+- **Props**:
+  ```ts
+  {{> props}}
+  ```
+
+## Usage
+
+```tsx
+{{> usage}}
+```
+
+## Examples
+
+{{#each examples}}
+### {{title}}
+```tsx
+{{code}}
+```
+{{/each}}
